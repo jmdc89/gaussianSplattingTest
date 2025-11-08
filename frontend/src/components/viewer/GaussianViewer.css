@@ -1,0 +1,11 @@
+.gaussian-viewer-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    background: #000;
+}
+
+.gaussian-viewer-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+}

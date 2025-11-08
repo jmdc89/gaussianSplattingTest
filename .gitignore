@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+/frontend/build/
+/backend/dist/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories
+/uploads/*
+!/uploads/.gitkeep
+/outputs/*
+!/outputs/.gitkeep
+/workspaces/*
+!/workspaces/.gitkeep
+/models/*
+!/models/.gitkeep
+
+# SSL certificates
+/ssl/*
+!/ssl/.gitkeep
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Testing
+coverage/
+.pytest_cache/

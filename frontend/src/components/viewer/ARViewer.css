@@ -1,0 +1,63 @@
+.ar-viewer-container {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.ar-button {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #007AFF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 122, 255, 0.4);
+    transition: all 0.3s ease;
+}
+
+.ar-button:hover {
+    background: #0051D5;
+    transform: translateX(-50%) translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 122, 255, 0.6);
+}
+
+.exit-ar-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: #FF3B30;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 0 2px 8px rgba(255, 59, 48, 0.4);
+    transition: all 0.3s ease;
+}
+
+.exit-ar-button:hover {
+    background: #D32F2F;
+    box-shadow: 0 4px 12px rgba(255, 59, 48, 0.6);
+}
+
+.ar-not-supported {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 30px;
+    background: rgba(255, 0, 0, 0.2);
+    border: 2px solid #ff4444;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    max-width: 400px;
+}
